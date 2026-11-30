@@ -283,59 +283,6 @@ window.LISTINGS = [
     }
   },
   {
-    "id": "jangchung1-oneroom",
-    "status": "공개",
-    "cat": "원룸·투룸",
-    "title": "장충동 풀옵션 원룸",
-    "loc": "중구 장충동1가",
-    "jibun": "38-60",
-    "deal": "월세",
-    "deposit": 500,
-    "rent": 44,
-    "fee": "7만원 (수도, 인터넷 포함)",
-    "area": 13,
-    "floor": "2층",
-    "totalFloor": "3층",
-    "rooms": "방 1개 (오픈형)",
-    "baths": "욕실 1개",
-    "dir": "남향 (안방 기준)",
-    "approval": "2015년 5월 13일",
-    "use": "단독주택",
-    "parking": "불가",
-    "violation": false,
-    "movein": "즉시 입주",
-    "options": "벽걸이 에어컨, 냉장고, 세탁기, 싱크대, 인덕션 / 개별난방",
-    "tags": [
-      "동대문역사문화공원역 도보 5분",
-      "풀옵션"
-    ],
-    "desc": "동대문역사문화공원역 도보 5분, 동대입구역 도보12분\n아담한 사이즈의 미니 풀옵션 원룸으로 짐이 많지 않은 분들께 추천 드립니다.\n동국대, 동대문쇼핑타운 모두 도보로 이동 가능한 위치 입니다.",
-    "photos": [
-      "listings/jangchung1-oneroom-1.jpg",
-      "listings/jangchung1-oneroom-2.jpg",
-      "listings/jangchung1-oneroom-3.jpg",
-      "listings/jangchung1-oneroom-4.jpg",
-      "listings/jangchung1-oneroom-5.jpg"
-    ],
-    "updated": "2026-11-28",
-    "zh": {
-      "title": "奖忠洞全配置一室",
-      "tags": [
-        "东大门历史文化公园站步行5分钟",
-        "全配置"
-      ],
-      "desc": "东大门历史文化公园站步行5分钟，东大入口站步行12分钟\n小巧的全配置迷你一室，推荐给行李不多的租客。\n东国大学、东大门购物区都可步行前往。"
-    },
-    "en": {
-      "title": "Fully furnished studio in Jangchung-dong",
-      "tags": [
-        "5 min to Dongdaemun History & Culture Park Stn",
-        "Fully furnished"
-      ],
-      "desc": "5 min walk to Dongdaemun History & Culture Park Station, 12 min to Dongguk Univ. Station.\nA compact, fully furnished mini studio, ideal if you don't have much luggage.\nDongguk University and the Dongdaemun shopping area are both within walking distance."
-    }
-  },
-  {
     "id": "mukjeong-office-b1",
     "status": "공개",
     "cat": "사무실",
