@@ -15,6 +15,60 @@
    ========================================================= */
 window.LISTINGS = [
   {
+    "id": "mukjeong-oneroom-4",
+    "status": "공개",
+    "cat": "원룸·투룸",
+    "title": "동대후문 풀옵션 원룸",
+    "loc": "중구 묵정동",
+    "jibun": "22-18",
+    "deal": "월세",
+    "deposit": 500,
+    "rent": 52,
+    "fee": "3만원 (인터넷 포함)",
+    "area": 16.5,
+    "areaNote": "실측 (약 5평)",
+    "floor": "1층",
+    "totalFloor": "3층",
+    "rooms": "방 1개 (오픈형)",
+    "baths": "욕실 1개",
+    "dir": "북향 (주된 출입구 기준)",
+    "approval": "건축물대장 미기재 (2017년 1월 전체 대수선)",
+    "use": "단독주택",
+    "parking": "불가",
+    "violation": false,
+    "movein": "2027년 1월 14일부터",
+    "options": "벽걸이 에어컨, 냉장고, 세탁기, 싱크대, 인덕션, 신발장",
+    "tags": [
+      "동대 후문",
+      "2017년 전체 대수선"
+    ],
+    "desc": "동국대 후문 인근 원룸입니다.\n2017년 1월 전체 대수선한 깔끔한 1층 원룸입니다.\n에어컨, 냉장고, 세탁기, 싱크대, 인덕션, 신발장 기본 옵션입니다.\n관리비 3만원에 인터넷 요금이 포함되어 있습니다.",
+    "photos": [
+      "listings/mukjeong-oneroom-4-1.jpg",
+      "listings/mukjeong-oneroom-4-2.jpg",
+      "listings/mukjeong-oneroom-4-3.jpg",
+      "listings/mukjeong-oneroom-4-4.jpg",
+      "listings/mukjeong-oneroom-4-5.jpg"
+    ],
+    "updated": "2026-11-30",
+    "zh": {
+      "title": "东国大后门 全配置一室",
+      "tags": [
+        "东国大后门",
+        "2017年整体大修"
+      ],
+      "desc": "位于东国大后门附近的一室。\n2017年1月整体大修，干净整洁的1楼一室。\n基本配置有空调、冰箱、洗衣机、水槽、电磁炉、鞋柜。\n管理费3万韩元，含网费。"
+    },
+    "en": {
+      "title": "Fully furnished studio near Dongguk Univ. back gate",
+      "tags": [
+        "Near Dongguk back gate",
+        "Fully renovated in 2017"
+      ],
+      "desc": "Studio near the Dongguk University back gate.\nA clean ground-floor studio, fully renovated in January 2017.\nAir conditioner, refrigerator, washing machine, sink, induction cooktop and shoe cabinet included.\nThe ₩30,000 maintenance fee includes internet."
+    }
+  },
+  {
     "id": "jangchung-oneroom-7",
     "status": "공개",
     "cat": "원룸·투룸",
