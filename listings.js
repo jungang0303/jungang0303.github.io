@@ -15,6 +15,61 @@
    ========================================================= */
 window.LISTINGS = [
   {
+    "id": "mukjeong-oneroom-5",
+    "status": "공개",
+    "cat": "원룸·투룸",
+    "title": "동대후문 넓은 원룸",
+    "loc": "중구 묵정동",
+    "deal": "월세",
+    "deposit": 500,
+    "rent": 65,
+    "fee": "7만원 (공용관리비, 수도, 인터넷 포함)",
+    "area": 26,
+    "areaNote": "공급 28㎡",
+    "floor": "3층",
+    "totalFloor": "4층",
+    "rooms": "방 1개 (오픈형)",
+    "baths": "욕실 1개",
+    "dir": "서향 (안방 기준)",
+    "approval": "2008년 1월 17일",
+    "use": "제2종근린생활시설",
+    "parking": "불가 (건물 전체 2대)",
+    "violation": false,
+    "movein": "2027년 1월 31일부터",
+    "options": "벽걸이 에어컨, 냉장고, 세탁기, 가스레인지, 싱크대, 신발장, 인터폰, CCTV / 개별난방",
+    "tags": [
+      "동국대 도보 5분",
+      "넓은 원룸"
+    ],
+    "desc": "동국대 도보5분, CJ빌딩 도보5분 거리에 위치한 넓은 원룸.\n동대입구역, 동대문역사문화공원역, 충무로역 모두 도보로 이동 가능하신 위치.\n동대생분들 또는 인근 직장인들께 추천 드립니다.\n주차는 불가능 합니다.\n*보증금 및 임대료 조절 불가능 합니다.",
+    "photos": [
+      "listings/mukjeong-oneroom-5-1.jpg",
+      "listings/mukjeong-oneroom-5-2.jpg",
+      "listings/mukjeong-oneroom-5-3.jpg",
+      "listings/mukjeong-oneroom-5-4.jpg",
+      "listings/mukjeong-oneroom-5-5.jpg",
+      "listings/mukjeong-oneroom-5-6.jpg",
+      "listings/mukjeong-oneroom-5-7.jpg"
+    ],
+    "updated": "2026-12-04",
+    "zh": {
+      "title": "东国大后门 宽敞一室",
+      "tags": [
+        "步行5分钟到东国大",
+        "宽敞一室"
+      ],
+      "desc": "距东国大学步行5分钟、距CJ大厦步行5分钟的宽敞一室。\n东大入口站、东大门历史文化公园站、忠武路站均可步行到达。\n推荐给东国大学生或附近上班族。\n不可停车。\n*押金及月租不可议价。"
+    },
+    "en": {
+      "title": "Spacious studio near Dongguk Univ. back gate",
+      "tags": [
+        "5 min walk to Dongguk Univ.",
+        "Spacious studio"
+      ],
+      "desc": "Spacious studio, a 5-minute walk from Dongguk University and from the CJ Building.\nDongguk Univ., Dongdaemun History & Culture Park and Chungmuro stations are all within walking distance.\nRecommended for Dongguk students and nearby office workers.\nParking is not available.\n*The deposit and rent are not negotiable."
+    }
+  },
+  {
     "id": "mukjeong-oneroom-4",
     "status": "공개",
     "cat": "원룸·투룸",
