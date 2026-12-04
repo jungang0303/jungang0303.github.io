@@ -191,7 +191,7 @@
       "실내 전용 화장실":"室内专用卫生间", "환기 설비":"通风设备", "탕비실":"茶水间", "내부 남녀 화장실 2개":"内部男女卫生间2个",
       "인터폰":"对讲机", "CCTV":"监控摄像头", "현관보안":"门禁系统"
     },
-    areaNote: { "임대 부분 (호실 중 일부)": "出租部分（房间的一部分）", "지하층 면적": "地下层面积", "지하층 전체": "整个地下层" },
+    areaNote: { "임대 부분 (호실 중 일부)": "出租部分（房间的一部分）", "실측 (약 4평)": "实测（约4坪）", "실측 (약 5평)": "实测（约5坪）", "지하층 면적": "地下层面积", "지하층 전체": "整个地下层" },
     areaWord: { "공급":"供应面积", "계약면적":"合同面积", "대지":"土地" },
     areaLabel: { "면적":"面积", "연면적":"总建筑面积", "허가일자":"建筑许可日期" },
     use: {
@@ -246,7 +246,7 @@
       "실내 전용 화장실":"private indoor restroom", "환기 설비":"ventilation", "탕비실":"pantry", "내부 남녀 화장실 2개":"2 restrooms inside (men's and women's)",
       "인터폰":"intercom", "CCTV":"CCTV", "현관보안":"entrance security lock"
     },
-    areaNote: { "임대 부분 (호실 중 일부)": "Rented portion (part of the unit)", "지하층 면적": "Basement floor area", "지하층 전체": "Entire basement floor" },
+    areaNote: { "임대 부분 (호실 중 일부)": "Rented portion (part of the unit)", "실측 (약 4평)": "Measured (approx. 4 pyeong)", "실측 (약 5평)": "Measured (approx. 5 pyeong)", "지하층 면적": "Basement floor area", "지하층 전체": "Entire basement floor" },
     areaWord: { "공급":"Supply area", "계약면적":"Contract area", "대지":"Land" },
     areaLabel: { "면적":"Area", "연면적":"Total floor area", "허가일자":"Building permit date" },
     use: {

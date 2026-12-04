@@ -15,6 +15,62 @@
    ========================================================= */
 window.LISTINGS = [
   {
+    "id": "mukjeong-oneroom-6",
+    "status": "공개",
+    "cat": "원룸·투룸",
+    "title": "동국대 듀이카앞 26년 수리 풀옵션 원룸",
+    "loc": "중구 묵정동",
+    "jibun": "22-31",
+    "deal": "월세",
+    "deposit": 500,
+    "rent": 50,
+    "fee": "3만원 (공용관리비, 수도 포함)",
+    "area": 13.2,
+    "areaNote": "실측 (약 4평)",
+    "floor": "1층",
+    "totalFloor": "2층",
+    "rooms": "방 1개 (오픈형)",
+    "baths": "욕실 1개",
+    "dir": "동향 (안방 기준)",
+    "approval": "1972년 6월 30일",
+    "use": "단독주택",
+    "parking": "불가",
+    "violation": false,
+    "movein": "2027년 1월 15일부터",
+    "options": "벽걸이 에어컨, 냉장고, 세탁기, 싱크대, 인덕션, 신발장, 인터폰 / 개별난방",
+    "tags": [
+      "2026년 2월 내부 수리",
+      "옵션 새로 설치"
+    ],
+    "desc": "동국대 듀이카(구 전산원) 건물 맞은편에 위치한 1층 원룸입니다.\n2026년 2월 내부 수리를 마친 깔끔한 방입니다.\n싱크대, 인덕션, 냉장고, 세탁기, 에어컨 모두 2026년 2월에 새로 설치했습니다.\n동국대 중문, 쪽문, 후문 모두 도보 2~5분 이내 거리 입니다.\n관리비 3만원 (공용관리비, 수도 포함)",
+    "photos": [
+      "listings/mukjeong-oneroom-6-1.jpg",
+      "listings/mukjeong-oneroom-6-2.jpg",
+      "listings/mukjeong-oneroom-6-3.jpg",
+      "listings/mukjeong-oneroom-6-4.jpg",
+      "listings/mukjeong-oneroom-6-5.jpg",
+      "listings/mukjeong-oneroom-6-6.jpg",
+      "listings/mukjeong-oneroom-6-7.jpg"
+    ],
+    "updated": "2026-12-04",
+    "zh": {
+      "title": "东国大Dewey楼对面 2026年装修 全配置一室",
+      "tags": [
+        "2026年2月室内装修",
+        "家电全新安装"
+      ],
+      "desc": "位于东国大学Dewey楼（原电算院）对面的1楼一室。\n2026年2月完成室内装修，干净整洁。\n水槽、电磁炉、冰箱、洗衣机、空调均于2026年2月全新安装。\n步行2~5分钟即可到达东国大学中门、侧门、后门。\n管理费3万韩元（含公共管理费、水费）。"
+    },
+    "en": {
+      "title": "Fully furnished studio opposite Dongguk's Dewey Hall, renovated 2026",
+      "tags": [
+        "Renovated Feb 2026",
+        "New appliances"
+      ],
+      "desc": "Ground-floor studio opposite Dongguk University's Dewey Hall (formerly the Computer Center).\nA clean room, fully renovated in February 2026.\nSink, induction cooktop, refrigerator, washing machine and air conditioner were all newly installed in February 2026.\nDongguk University's middle, side and back gates are all a 2-5 minute walk away.\nMaintenance fee ₩30,000 (incl. common fees and water)."
+    }
+  },
+  {
     "id": "mukjeong-oneroom-5",
     "status": "공개",
     "cat": "원룸·투룸",
