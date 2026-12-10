@@ -15,6 +15,59 @@
    ========================================================= */
 window.LISTINGS = [
   {
+    "id": "mukjeong-oneroom-3",
+    "status": "공개",
+    "cat": "원룸·투룸",
+    "title": "동국대 후문 풀옵션 원룸",
+    "loc": "중구 묵정동",
+    "jibun": "24-7",
+    "deal": "월세",
+    "deposit": 1000,
+    "rent": 69,
+    "fee": "9만원 (공용관리비, 수도, 인터넷 포함)",
+    "area": 19.8,
+    "floor": "2층",
+    "totalFloor": "지상 2층, 지하 1층",
+    "rooms": "방 1개 (오픈형)",
+    "baths": "욕실 1개",
+    "dir": "남향 (안방 기준)",
+    "approval": "1992년 6월 13일",
+    "use": "단독주택",
+    "parking": "불가",
+    "movein": "2027년 2월 15일부터",
+    "options": "벽걸이 에어컨, 옷장, 신발장, 냉장고, 세탁기, 인덕션, CCTV / 개별난방",
+    "tags": [
+      "동대 후문 도보 5분",
+      "풀옵션"
+    ],
+    "desc": "동대후문 도보5분, 동대 중문 도보5분 거리 풀옵션 깨끗한 원룸 입니다.\n초등학교 인근에 위치해 있어 치안 걱정 없는 안심 원룸.\n동국대 또는 인근 CJ직장인분들께 추천 드립니다.",
+    "photos": [
+      "listings/mukjeong-oneroom-3-1.jpg",
+      "listings/mukjeong-oneroom-3-2.jpg",
+      "listings/mukjeong-oneroom-3-3.jpg",
+      "listings/mukjeong-oneroom-3-4.jpg",
+      "listings/mukjeong-oneroom-3-5.jpg",
+      "listings/mukjeong-oneroom-3-6.jpg"
+    ],
+    "updated": "2026-12-10",
+    "zh": {
+      "title": "东国大后门 全配置一室",
+      "tags": [
+        "东国大后门步行5分钟",
+        "全配置"
+      ],
+      "desc": "距东国大后门步行5分钟、中门步行5分钟的干净全配置一室。\n靠近小学，治安放心的安心一室。\n推荐给东国大学生或附近CJ上班族。"
+    },
+    "en": {
+      "title": "Fully furnished studio near Dongguk Univ. back gate",
+      "tags": [
+        "5 min walk to Dongguk back gate",
+        "Fully furnished"
+      ],
+      "desc": "Clean, fully furnished studio, a 5-minute walk from both the back gate and the middle gate of Dongguk University.\nNear an elementary school, so the area feels safe.\nRecommended for Dongguk students and nearby CJ office workers."
+    }
+  },
+  {
     "id": "mukjeong-oneroom-6",
     "status": "공개",
     "cat": "원룸·투룸",
@@ -286,111 +339,6 @@ window.LISTINGS = [
         "1.5-room layout"
       ],
       "desc": "1-minute walk to the Dongguk side gate, 5 minutes to Dongguk Univ. Station.\nA 1.5-room unit with the bedroom separated from the living area.\nRefrigerator, washing machine, air conditioner, sink and electric cooktop included.\nRecommended for students who want a studio with separate sleeping and living spaces."
-    }
-  },
-  {
-    "id": "mukjeong-oneroom-2",
-    "status": "공개",
-    "cat": "원룸·투룸",
-    "title": "동대후문 주방분리형 원룸",
-    "loc": "중구 묵정동",
-    "jibun": "24-7",
-    "deal": "월세",
-    "deposit": 1000,
-    "rent": 69,
-    "fee": "9만원 (공용관리비, 수도, 인터넷 포함)",
-    "area": 19.83,
-    "floor": "2층",
-    "totalFloor": "지상 2층, 지하 1층",
-    "rooms": "방 1개 (오픈형)",
-    "baths": "욕실 1개",
-    "dir": "서향 (안방 기준)",
-    "approval": "1992년 6월 13일",
-    "use": "단독주택",
-    "parking": "불가",
-    "movein": "2027년 2월 19일부터",
-    "options": "벽걸이 에어컨, 옷장, 신발장, 냉장고, 세탁기, 인덕션, CCTV / 개별난방",
-    "tags": [
-      "동대 후문 도보 3분",
-      "주방 분리형"
-    ],
-    "desc": "동대 후문 도보3분 거리에 위치한 주방 분리형 풀옵션 원룸\n초등학교 인근에 위치해 있어 치안 걱정 없는 안심 원룸.\n동국대 또는 인근 CJ직장인분들께 추천 드립니다.",
-    "photos": [
-      "listings/mukjeong-oneroom-2-1.jpg",
-      "listings/mukjeong-oneroom-2-2.jpg",
-      "listings/mukjeong-oneroom-2-3.jpg",
-      "listings/mukjeong-oneroom-2-4.jpg",
-      "listings/mukjeong-oneroom-2-5.jpg"
-    ],
-    "updated": "2026-11-24",
-    "zh": {
-      "title": "东国大后门 厨房分离式一室",
-      "tags": [
-        "东国大后门步行3分钟",
-        "厨房分离式"
-      ],
-      "desc": "位于东国大后门步行3分钟处的厨房分离式全配置一室。\n靠近小学，治安放心的安心一室。\n推荐给东国大学生或附近CJ上班族。"
-    },
-    "en": {
-      "title": "Studio with separate kitchen near Dongguk Univ. back gate",
-      "tags": [
-        "3 min walk to Dongguk back gate",
-        "Separate kitchen"
-      ],
-      "desc": "Fully furnished studio with a separate kitchen, a 3-minute walk from the Dongguk University back gate.\nNear an elementary school, so the area feels safe.\nRecommended for Dongguk students and nearby CJ office workers."
-    }
-  },
-  {
-    "id": "mukjeong-oneroom-3",
-    "status": "공개",
-    "cat": "원룸·투룸",
-    "title": "동국대 후문 풀옵션 원룸",
-    "loc": "중구 묵정동",
-    "jibun": "24-7",
-    "deal": "월세",
-    "deposit": 1000,
-    "rent": 69,
-    "fee": "9만원 (공용관리비, 수도, 인터넷 포함)",
-    "area": 19.8,
-    "floor": "2층",
-    "totalFloor": "지상 2층, 지하 1층",
-    "rooms": "방 1개 (오픈형)",
-    "baths": "욕실 1개",
-    "dir": "남향 (안방 기준)",
-    "approval": "1992년 6월 13일",
-    "use": "단독주택",
-    "parking": "불가",
-    "movein": "2027년 2월 15일부터",
-    "options": "벽걸이 에어컨, 옷장, 신발장, 냉장고, 세탁기, 인덕션, CCTV / 개별난방",
-    "tags": [
-      "동대 후문 도보 5분",
-      "풀옵션"
-    ],
-    "desc": "동대후문 도보5분, 동대 중문 도보5분 거리 풀옵션 깨끗한 원룸 입니다.\n초등학교 인근에 위치해 있어 치안 걱정 없는 안심 원룸.\n동국대 또는 인근 CJ직장인분들께 추천 드립니다.",
-    "photos": [
-      "listings/mukjeong-oneroom-3-1.jpg",
-      "listings/mukjeong-oneroom-3-2.jpg",
-      "listings/mukjeong-oneroom-3-3.jpg",
-      "listings/mukjeong-oneroom-3-4.jpg",
-      "listings/mukjeong-oneroom-3-5.jpg",
-      "listings/mukjeong-oneroom-3-6.jpg"
-    ],
-    "updated": "2026-11-24",
-    "zh": {
-      "title": "东国大后门 全配置一室",
-      "tags": [
-        "东国大后门步行5分钟",
-        "全配置"
-      ],
-      "desc": "距东国大后门步行5分钟、中门步行5分钟的干净全配置一室。\n靠近小学，治安放心的安心一室。\n推荐给东国大学生或附近CJ上班族。"
-    },
-    "en": {
-      "title": "Fully furnished studio near Dongguk Univ. back gate",
-      "tags": [
-        "5 min walk to Dongguk back gate",
-        "Fully furnished"
-      ],
-      "desc": "Clean, fully furnished studio, a 5-minute walk from both the back gate and the middle gate of Dongguk University.\nNear an elementary school, so the area feels safe.\nRecommended for Dongguk students and nearby CJ office workers."
     }
   },
   {
