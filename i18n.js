@@ -17,7 +17,8 @@
     "중구 묵정동":   ["中区 墨井洞", "Mukjeong-dong, Jung-gu"],
     "중구 을지로4가": ["中区 乙支路4街", "Euljiro 4-ga, Jung-gu"],
     "중구 필동3가":  ["中区 笔洞3街", "Pil-dong 3-ga, Jung-gu"],
-    "중구 오장동":   ["中区 五壮洞", "Ojang-dong, Jung-gu"]
+    "중구 오장동":   ["中区 五壮洞", "Ojang-dong, Jung-gu"],
+    "중구 광희동2가": ["中区 光熙洞2街", "Gwanghui-dong 2-ga, Jung-gu"]
   };
   /* 만원 단위 금액 해석: "2억 6,500만원" -> 26500 */
   const parseMan = s => { const m = String(s).match(/(?:(\d+)억)?\s*(?:([\d,.]+)만)?/); if (!m || (!m[1] && !m[2])) return null; return (m[1] ? +m[1]*10000 : 0) + (m[2] ? +m[2].replace(/,/g,"") : 0); };
@@ -182,14 +183,15 @@
       "불가": "不可停车", "1대 가능 (이용 시 관리비 월 15만원)": "可停1辆（使用时管理费每月15万韩元）",
       "50평당 1대 무료 (건물 전체 47대)": "每50坪免费1个车位（整栋共47个车位）", "1대 가능 (건물 전체 15대)": "可停1辆（整栋共15个车位）",
       "불가 (바로 옆 건물 월주차 알선 가능)": "不可停车（可介绍隔壁楼的月租车位）",
-      "불가 (건물 전체 2대)": "不可停车（整栋共2个车位）"
+      "불가 (건물 전체 2대)": "不可停车（整栋共2个车位）",
+      "불가 (건물 전체 6대, 현재 만차)": "不可停车（整栋共6个车位，目前已满）"
     },
     opt: {
       "벽걸이 에어컨":"壁挂式空调", "천장형 에어컨":"吸顶式空调", "침대":"床", "책상":"书桌", "옷장":"衣柜", "신발장":"鞋柜",
       "냉장고":"冰箱", "세탁기":"洗衣机", "싱크대":"水槽", "방범창":"防盗窗", "인덕션":"电磁炉", "전자레인지":"微波炉", "가스레인지":"燃气灶",
       "엘리베이터":"电梯", "엘리베이터 2대":"电梯2部", "테라스":"露台", "베란다":"阳台", "개별난방":"独立供暖",
       "실내 전용 화장실":"室内专用卫生间", "환기 설비":"通风设备", "탕비실":"茶水间", "내부 남녀 화장실 2개":"内部男女卫生间2个",
-      "인터폰":"对讲机", "CCTV":"监控摄像头", "현관보안":"门禁系统"
+      "인터폰":"对讲机", "비디오폰":"可视门铃", "화재경보기":"火灾报警器", "CCTV":"监控摄像头", "현관보안":"门禁系统"
     },
     areaNote: { "임대 부분 (호실 중 일부)": "出租部分（房间的一部分）", "실측 (약 4평)": "实测（约4坪）", "실측 (약 5평)": "实测（约5坪）", "지하층 면적": "地下层面积", "지하층 전체": "整个地下层" },
     areaWord: { "공급":"供应面积", "계약면적":"合同面积", "대지":"土地" },
@@ -237,14 +239,15 @@
       "불가": "Not available", "1대 가능 (이용 시 관리비 월 15만원)": "1 space (maintenance fee becomes ₩150,000/month)",
       "50평당 1대 무료 (건물 전체 47대)": "1 free space per 50 pyeong (47 spaces in the building)", "1대 가능 (건물 전체 15대)": "1 space available (15 spaces in the building)",
       "불가 (바로 옆 건물 월주차 알선 가능)": "Not available (monthly parking next door can be arranged)",
-      "불가 (건물 전체 2대)": "Not available (2 spaces in the building)"
+      "불가 (건물 전체 2대)": "Not available (2 spaces in the building)",
+      "불가 (건물 전체 6대, 현재 만차)": "Not available (6 spaces in the building, currently full)"
     },
     opt: {
       "벽걸이 에어컨":"wall AC", "천장형 에어컨":"ceiling AC", "침대":"bed", "책상":"desk", "옷장":"wardrobe", "신발장":"shoe cabinet",
       "냉장고":"refrigerator", "세탁기":"washing machine", "싱크대":"sink", "방범창":"window security bars", "인덕션":"induction cooktop", "전자레인지":"microwave", "가스레인지":"gas stove",
       "엘리베이터":"elevator", "엘리베이터 2대":"2 elevators", "테라스":"terrace", "베란다":"balcony", "개별난방":"individual heating",
       "실내 전용 화장실":"private indoor restroom", "환기 설비":"ventilation", "탕비실":"pantry", "내부 남녀 화장실 2개":"2 restrooms inside (men's and women's)",
-      "인터폰":"intercom", "CCTV":"CCTV", "현관보안":"entrance security lock"
+      "인터폰":"intercom", "비디오폰":"video doorphone", "화재경보기":"fire alarm", "CCTV":"CCTV", "현관보안":"entrance security lock"
     },
     areaNote: { "임대 부분 (호실 중 일부)": "Rented portion (part of the unit)", "실측 (약 4평)": "Measured (approx. 4 pyeong)", "실측 (약 5평)": "Measured (approx. 5 pyeong)", "지하층 면적": "Basement floor area", "지하층 전체": "Entire basement floor" },
     areaWord: { "공급":"Supply area", "계약면적":"Contract area", "대지":"Land" },
