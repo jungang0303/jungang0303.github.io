@@ -889,62 +889,6 @@ window.LISTINGS = [
     }
   },
   {
-    "id": "pildong-tworoom-sale-b",
-    "status": "공개",
-    "cat": "빌라",
-    "title": "충무로역 도보6분 풀옵션 투룸 빌라",
-    "loc": "중구 필동3가",
-    "jibun": "39-7",
-    "deal": "매매",
-    "deposit": 30000,
-    "fee": "7.5만원",
-    "lease": "보증금 2,000만원 / 월 110만원",
-    "area": 27.57,
-    "areaNote": "공급 39.24㎡",
-    "floor": "중층",
-    "totalFloor": "6층",
-    "rooms": "방 2개",
-    "baths": "욕실 1개",
-    "dir": "북향 (거실 기준)",
-    "approval": "2017년 11월 15일",
-    "use": "공동주택",
-    "parking": "건물 전체 10대",
-    "violation": false,
-    "movein": "2027년 2월 18일부터",
-    "options": "천장형 에어컨, 신발장, 냉장고, 세탁기, 싱크대, 엘리베이터 / 개별난방",
-    "tags": [
-      "충무로역 도보 6분",
-      "동국대 도보 1분"
-    ],
-    "desc": "충무로역 도보 6분, 동국대학교 도보 1분 거리 풀옵션 투룸 빌라입니다. 동국대 기숙사 바로 앞에 위치해 있어 임대 수요가 풍부하고, 연중 공실 걱정 없는 다세대 빌라입니다. 집을 보시려면 며칠 전에 방문 약속을 잡고 보실 수 있습니다.",
-    "photos": [
-      "listings/pildong-tworoom-sale-b-1.jpg",
-      "listings/pildong-tworoom-sale-b-2.jpg",
-      "listings/pildong-tworoom-sale-b-3.jpg",
-      "listings/pildong-tworoom-sale-b-4.jpg",
-      "listings/pildong-tworoom-sale-b-5.jpg",
-      "listings/pildong-tworoom-sale-b-6.jpg",
-      "listings/pildong-tworoom-sale-b-7.jpg"
-    ],
-    "updated": "2026-10-30",
-    "zh": {
-      "title": "忠武路站步行6分钟 全配置两室公寓",
-      "tags": [
-        "忠武路站步行6分钟",
-        "东国大学步行1分钟"
-      ],
-      "desc": "距忠武路站步行6分钟、东国大学步行1分钟的全配置两室公寓（多户住宅）。位于东国大学宿舍正前方，租房需求旺盛，全年不用担心空置。看房请提前几天预约。"
-    },
-    "en": {
-      "title": "Fully furnished 2-room villa, 6 min to Chungmuro Stn",
-      "tags": [
-        "6 min to Chungmuro Stn",
-        "1 min to Dongguk Univ."
-      ],
-      "desc": "A fully furnished two-room villa (multi-unit house) 6 minutes from Chungmuro Station and 1 minute from Dongguk University. Right in front of the Dongguk dormitory, rental demand is strong and vacancy is not a worry year-round. Please book a viewing a few days in advance."
-    }
-  },
-  {
     "id": "ojang-oneroom-sale",
     "status": "공개",
     "cat": "원룸·투룸",
