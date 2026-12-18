@@ -184,7 +184,7 @@
       "50평당 1대 무료 (건물 전체 47대)": "每50坪免费1个车位（整栋共47个车位）", "1대 가능 (건물 전체 15대)": "可停1辆（整栋共15个车位）",
       "불가 (바로 옆 건물 월주차 알선 가능)": "不可停车（可介绍隔壁楼的月租车位）",
       "불가 (건물 전체 2대)": "不可停车（整栋共2个车位）",
-      "불가 (건물 전체 6대, 현재 만차)": "不可停车（整栋共6个车位，目前已满）"
+      "불가 (건물 전체 6대, 현재 만차)": "不可停车（整栋共6个车位，目前已满）", "불가 (건물 전체 7대, 현재 만차)": "不可停车（整栋共7个车位，目前已满）"
     },
     opt: {
       "벽걸이 에어컨":"壁挂式空调", "천장형 에어컨":"吸顶式空调", "침대":"床", "책상":"书桌", "옷장":"衣柜", "신발장":"鞋柜",
@@ -240,7 +240,7 @@
       "50평당 1대 무료 (건물 전체 47대)": "1 free space per 50 pyeong (47 spaces in the building)", "1대 가능 (건물 전체 15대)": "1 space available (15 spaces in the building)",
       "불가 (바로 옆 건물 월주차 알선 가능)": "Not available (monthly parking next door can be arranged)",
       "불가 (건물 전체 2대)": "Not available (2 spaces in the building)",
-      "불가 (건물 전체 6대, 현재 만차)": "Not available (6 spaces in the building, currently full)"
+      "불가 (건물 전체 6대, 현재 만차)": "Not available (6 spaces in the building, currently full)", "불가 (건물 전체 7대, 현재 만차)": "Not available (7 spaces in the building, currently full)"
     },
     opt: {
       "벽걸이 에어컨":"wall AC", "천장형 에어컨":"ceiling AC", "침대":"bed", "책상":"desk", "옷장":"wardrobe", "신발장":"shoe cabinet",

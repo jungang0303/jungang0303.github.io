@@ -15,6 +15,123 @@
    ========================================================= */
 window.LISTINGS = [
   {
+    "id": "mukjeong-oneroom-7",
+    "status": "공개",
+    "cat": "원룸·투룸",
+    "title": "동국대 도보2분 큰길가 넓은 원룸",
+    "loc": "중구 묵정동",
+    "jibun": "22-22",
+    "deal": "월세",
+    "deposit": 3000,
+    "rent": 56,
+    "fee": "5만원 (공용관리비, 인터넷, TV 포함)",
+    "area": 18.61,
+    "areaNote": "공급 25㎡",
+    "floor": "2층",
+    "totalFloor": "5층",
+    "rooms": "방 1개 (오픈형)",
+    "baths": "욕실 1개",
+    "dir": "북향 (거실 기준)",
+    "approval": "2013년 1월 8일",
+    "use": "공동주택",
+    "parking": "불가 (건물 전체 7대, 현재 만차)",
+    "violation": false,
+    "movein": "2027년 2월 5일부터 (협의 가능)",
+    "options": "벽걸이 에어컨, 냉장고, 세탁기, 싱크대, 인덕션, 신발장, 인터폰, CCTV, 현관보안, 화재경보기, 엘리베이터 / 개별난방",
+    "tags": [
+      "동국대 도보 2분",
+      "엘리베이터"
+    ],
+    "desc": "동대 듀이카앞 넓은 풀옵션 원룸입니다.\n실 사용 면적 약 25㎡ 으로 넓습니다.\n엘리베이터, CCTV 있습니다.\n큰길가로 여성분들에게도 안전한 원룸으로 추천 드립니다.\n주차장은 있으나 현재 만차로 주차는 불가능 합니다.\n관리비 5만원 (공용관리비, 인터넷, TV 포함)",
+    "photos": [
+      "listings/mukjeong-oneroom-7-1.jpg",
+      "listings/mukjeong-oneroom-7-2.jpg",
+      "listings/mukjeong-oneroom-7-3.jpg",
+      "listings/mukjeong-oneroom-7-4.jpg",
+      "listings/mukjeong-oneroom-7-5.jpg",
+      "listings/mukjeong-oneroom-7-6.jpg"
+    ],
+    "updated": "2026-12-18",
+    "zh": {
+      "title": "东国大步行2分钟 大马路边 宽敞一室",
+      "tags": [
+        "东国大学步行2分钟",
+        "电梯"
+      ],
+      "desc": "位于东国大Dewey楼前的宽敞全配置一室。\n实际使用面积约25㎡，空间宽敞。\n有电梯和监控摄像头。\n位于大马路边，推荐给女性的安全一室。\n建筑有停车场，但目前车位已满，无法停车。\n管理费5万韩元（含公共管理费、网络、电视）。",
+      "areaNote": "供应面积25㎡"
+    },
+    "en": {
+      "title": "Spacious studio on main road, 2 min walk to Dongguk Univ.",
+      "tags": [
+        "2 min to Dongguk Univ.",
+        "Elevator"
+      ],
+      "desc": "A spacious, fully furnished studio in front of Dongguk University's Dewey Hall.\nActual usable area is about 25㎡, so it feels roomy.\nElevator and CCTV available.\nOn the main road, recommended as a safe studio for women.\nThe building has parking, but it is currently full, so parking is not available.\nMaintenance fee ₩50,000 (incl. common fees, internet and TV).",
+      "areaNote": "Supply area 25㎡"
+    }
+  },
+  {
+    "id": "mukjeong-tworoom",
+    "status": "공개",
+    "cat": "원룸·투룸",
+    "title": "동국대 인근 거실 있는 넓은 투룸",
+    "loc": "중구 묵정동",
+    "jibun": "25-15",
+    "deal": "월세",
+    "deposit": 2000,
+    "rent": 130,
+    "fee": "5만원",
+    "area": 56.73,
+    "areaLabel": "면적",
+    "areaNote": "건축물대장 2층 면적",
+    "floor": "2층",
+    "totalFloor": "3층",
+    "rooms": "방 2개",
+    "baths": "욕실 1개",
+    "dir": "남향 (안방 기준)",
+    "approval": "1964년 8월 18일",
+    "use": "단독주택",
+    "parking": "불가",
+    "violation": true,
+    "movein": "2027년 2월 6일부터",
+    "options": "벽걸이 에어컨, 냉장고, 세탁기, 싱크대, 신발장 / 개별난방",
+    "tags": [
+      "방 2개 + 거실 겸 주방",
+      "2층 전체"
+    ],
+    "desc": "동국대학교 인근 2층 투룸입니다.\n방 2개와 거실 겸 주방, 욕실 1개로 구성된 넓은 구조입니다.\n건축물대장 기준 2층 면적 56.73㎡ 입니다.\n2027년 2월 6일부터 입주 가능합니다.\n관리비 5만원",
+    "photos": [
+      "listings/mukjeong-tworoom-1.jpg",
+      "listings/mukjeong-tworoom-2.jpg",
+      "listings/mukjeong-tworoom-3.jpg",
+      "listings/mukjeong-tworoom-4.jpg",
+      "listings/mukjeong-tworoom-5.jpg",
+      "listings/mukjeong-tworoom-6.jpg",
+      "listings/mukjeong-tworoom-7.jpg",
+      "listings/mukjeong-tworoom-8.jpg"
+    ],
+    "updated": "2026-12-18",
+    "zh": {
+      "title": "东国大附近 带客厅 宽敞两室",
+      "tags": [
+        "两室+客厅兼厨房",
+        "整层2楼"
+      ],
+      "desc": "东国大学附近的2楼两室。\n由2个房间、客厅兼厨房、1个卫生间组成，空间宽敞。\n按建筑物台账，2楼面积为56.73㎡。\n2027年2月6日起可入住。\n管理费5万韩元。",
+      "areaNote": "建筑物台账2楼面积"
+    },
+    "en": {
+      "title": "Spacious 2-room with living room near Dongguk Univ.",
+      "tags": [
+        "2 rooms + living/kitchen",
+        "Whole 2nd floor"
+      ],
+      "desc": "A 2nd-floor two-room unit near Dongguk University.\nSpacious layout with 2 rooms, a living room with kitchen, and 1 bathroom.\nThe 2nd-floor area is 56.73㎡ per the building register.\nAvailable from February 6, 2027.\nMaintenance fee ₩50,000.",
+      "areaNote": "2nd-floor area per building register"
+    }
+  },
+  {
     "id": "jangchung-oneroom-10",
     "status": "공개",
     "cat": "원룸·투룸",
