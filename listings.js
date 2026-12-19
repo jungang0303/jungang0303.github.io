@@ -15,6 +15,63 @@
    ========================================================= */
 window.LISTINGS = [
   {
+    "id": "jangchung1-oneroom-4",
+    "status": "공개",
+    "cat": "원룸·투룸",
+    "title": "동대문역사문화공원역 도보5분 풀옵션 원룸",
+    "loc": "중구 장충동1가",
+    "jibun": "38-60",
+    "deal": "월세",
+    "deposit": 500,
+    "rent": 55,
+    "fee": "7만원 (공용관리비, 수도, 인터넷 포함)",
+    "area": 13.22,
+    "floor": "3층",
+    "totalFloor": "3층",
+    "rooms": "방 1개 (오픈형)",
+    "baths": "욕실 1개",
+    "dir": "남동향 (안방 기준)",
+    "approval": "2015년 5월 13일",
+    "use": "단독주택",
+    "parking": "불가",
+    "violation": false,
+    "movein": "2027년 2월 16일부터",
+    "options": "벽걸이 에어컨, 냉장고, 세탁기, 싱크대, 인덕션, 인터폰, CCTV, 현관보안 / 개별난방",
+    "tags": [
+      "동대문역사문화공원역 도보 5분",
+      "풀옵션",
+      "미니 원룸"
+    ],
+    "desc": "동대입구역 도보12분, 동대문역사문화공원역 도보5분 거리\n\n아담한 미니 원룸으로 짐 많이 없으신 동대문 직장인 또는 동대생분들에게 추천드립니다.",
+    "photos": [
+      "listings/jangchung1-oneroom-4-1.jpg",
+      "listings/jangchung1-oneroom-4-2.jpg",
+      "listings/jangchung1-oneroom-4-3.jpg",
+      "listings/jangchung1-oneroom-4-4.jpg",
+      "listings/jangchung1-oneroom-4-5.jpg",
+      "listings/jangchung1-oneroom-4-6.jpg"
+    ],
+    "updated": "2026-12-19",
+    "zh": {
+      "title": "东大门历史文化公园站步行5分钟全配置一室",
+      "tags": [
+        "东大门历史文化公园站步行5分钟",
+        "全配置",
+        "迷你一室"
+      ],
+      "desc": "东大入口站步行12分钟，东大门历史文化公园站步行5分钟\n\n小巧的迷你一室，推荐给行李不多的东大门上班族或东国大学学生。"
+    },
+    "en": {
+      "title": "Fully furnished studio, 5 min to Dongdaemun History & Culture Park Stn",
+      "tags": [
+        "5 min to Dongdaemun History & Culture Park Stn",
+        "Fully furnished",
+        "Compact studio"
+      ],
+      "desc": "12 min walk to Dongguk Univ. Station, 5 min walk to Dongdaemun History & Culture Park Station.\n\nA cozy compact studio, recommended for Dongdaemun commuters or Dongguk University students who travel light."
+    }
+  },
+  {
     "id": "mukjeong-oneroom-8",
     "status": "공개",
     "cat": "원룸·투룸",
