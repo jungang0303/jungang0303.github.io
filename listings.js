@@ -15,6 +15,61 @@
    ========================================================= */
 window.LISTINGS = [
   {
+    "id": "mukjeong-oneroom-8",
+    "status": "공개",
+    "cat": "원룸·투룸",
+    "title": "동대후문 도보3분 풀옵션 원룸",
+    "loc": "중구 묵정동",
+    "jibun": "24-6",
+    "deal": "월세",
+    "deposit": 1000,
+    "rent": 60,
+    "fee": "3만원 (수도요금 포함)",
+    "area": 18,
+    "floor": "2층",
+    "totalFloor": "4층",
+    "rooms": "방 1개 (오픈형)",
+    "baths": "욕실 1개",
+    "dir": "남향 (안방 기준)",
+    "approval": "1992년 9월 17일",
+    "use": "단독주택",
+    "parking": "불가",
+    "violation": false,
+    "movein": "2027년 2월 25일부터",
+    "options": "벽걸이 에어컨, 냉장고, 세탁기, 싱크대, 인덕션, 옷장, 신발장 / 개별난방",
+    "tags": [
+      "동국대 후문 도보 3분",
+      "풀옵션"
+    ],
+    "desc": "동대후문 도보3분, 동대입구역 도보7분 거리 풀옵션 원룸입니다.\n원룸 내부가 깔끔하고 에어컨, 냉장고, 세탁기, 인덕션이 갖춰져 있습니다.\n동국대 후문이 가깝고 퇴계로5가 근처라 학생, 직장인분들께 추천드립니다.\n주차는 불가능합니다.\n관리비 3만원 (수도요금 포함)",
+    "photos": [
+      "listings/mukjeong-oneroom-8-1.jpg",
+      "listings/mukjeong-oneroom-8-2.jpg",
+      "listings/mukjeong-oneroom-8-3.jpg",
+      "listings/mukjeong-oneroom-8-4.jpg",
+      "listings/mukjeong-oneroom-8-5.jpg",
+      "listings/mukjeong-oneroom-8-6.jpg",
+      "listings/mukjeong-oneroom-8-7.jpg"
+    ],
+    "updated": "2026-12-19",
+    "zh": {
+      "title": "东国大后门步行3分钟 全配置一室",
+      "tags": [
+        "东国大学后门步行3分钟",
+        "全配置"
+      ],
+      "desc": "距东国大后门步行3分钟、东大入口站步行7分钟的全配置一室。\n室内干净整洁，配有空调、冰箱、洗衣机、电磁炉。\n靠近东国大后门和退溪路5街，推荐给学生和上班族。\n无法停车。\n管理费3万韩元（含水费）。"
+    },
+    "en": {
+      "title": "Fully furnished studio, 3 min walk to Dongguk Univ. back gate",
+      "tags": [
+        "3 min to Dongguk back gate",
+        "Fully furnished"
+      ],
+      "desc": "A fully furnished studio, 3 minutes' walk from Dongguk University's back gate and 7 minutes from Dongguk Univ. Station.\nThe room is clean and comes with an air conditioner, refrigerator, washing machine and induction cooktop.\nClose to the Dongguk back gate and Toegye-ro 5-ga, recommended for students and office workers.\nParking is not available.\nMaintenance fee ₩30,000 (incl. water)."
+    }
+  },
+  {
     "id": "mukjeong-oneroom-7",
     "status": "공개",
     "cat": "원룸·투룸",
