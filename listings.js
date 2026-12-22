@@ -15,6 +15,66 @@
    ========================================================= */
 window.LISTINGS = [
   {
+    "id": "mukjeong-land-4lots",
+    "status": "공개",
+    "cat": "인쇄 공장·창고",
+    "title": "공장 신축 추천, 4필지 합필 코너 부지",
+    "loc": "중구 묵정동",
+    "deal": "매매",
+    "deposit": 750000,
+    "area": 379.4,
+    "areaLabel": "대지면적",
+    "areaNote": "4필지 합계 · 기존 건물 4개 동 연면적 합계 486.68㎡",
+    "floor": "건물 전체 (4개 동)",
+    "totalFloor": "지상 2~3층",
+    "dir": "동향 (주된 도로 기준)",
+    "approval": "1955년 11월 1일 · 1961년 6월 20일 · 1996년 9월 16일 · 2024년 5월 16일 (기존 4개 동)",
+    "use": "근린생활시설 (기존 4개 동)",
+    "parking": "기존 1대 (4개 동 합계)",
+    "violation": false,
+    "movein": "2029년 8월 30일부터 (협의 가능)",
+    "tags": [
+      "4필지 일괄 매매",
+      "동·남 2면 도로 코너",
+      "신축 기획설계안 있음"
+    ],
+    "desc": "묵정동 4필지(대지 합계 379.4㎡, 약 114.8평)를 일괄 매매합니다. 동측 약 15m, 남측 약 6m 도로에 접한 코너 부지로, 인쇄 공장 등 사옥 신축을 계획하시는 분께 추천드립니다.\n제3종일반주거지역, 지구단위계획구역이며, 현재 지상 2~3층 건물 4개 동(연면적 합계 486.68㎡)이 있습니다.\nAI 기획설계(플렉시티) 예시로는 지하 1층, 지상 5층, 연면적 약 1,008㎡, 용적률 약 246%(허용 250% 이내), 1층 작업장 전용 약 123㎡(층고 4m), 주차 계획 9대(법정 7대) 규모를 검토했습니다.\n사진의 조감도, 평면도, 단면도는 기획설계 예시이며 실제 인허가(공장·제조업소 가능 여부, 용적률, 주차 등) 결과와 다를 수 있습니다. 도로 폭은 지도 측정값으로 실측과 다를 수 있습니다.",
+    "photos": [
+      "listings/mukjeong-land-4lots-1.jpg",
+      "listings/mukjeong-land-4lots-2.jpg",
+      "listings/mukjeong-land-4lots-3.jpg"
+    ],
+    "updated": "2026-12-22",
+    "zh": {
+      "title": "推荐新建工厂 4块地合并 转角地块",
+      "tags": [
+        "4块地一并出售",
+        "东·南两面临路转角",
+        "附新建规划设计方案"
+      ],
+      "areaNote": "4块地合计 · 现有4栋建筑总建筑面积合计486.68㎡",
+      "floor": "整栋（4栋）",
+      "totalFloor": "地上2~3层",
+      "dir": "朝东（以主要道路为准）",
+      "parking": "现有1个车位（4栋合计）",
+      "desc": "墨井洞（묵정동）4块地（土地合计379.4㎡，约114.8坪）一并出售。东侧临约15m道路、南侧临约6m道路的转角地块，推荐给计划新建印刷工厂等自用大楼的客户。\n属于第三类一般住宅区、地区单位规划区，目前地上有4栋地上2~3层建筑（总建筑面积合计486.68㎡）。\n根据AI规划设计（플렉시티）示例，已研究地下1层、地上5层、总建筑面积约1,008㎡、容积率约246%（允许250%以内）、1层作业场专用约123㎡（层高4m）、规划停车9个（法定7个）的规模。\n照片中的鸟瞰图、平面图、剖面图为规划设计示例，可能与实际许可结果（是否可建工厂·制造业所、容积率、停车等）不同。道路宽度为地图测量值，可能与实测不同。"
+    },
+    "en": {
+      "title": "Corner site of 4 merged lots, ideal for a new factory",
+      "tags": [
+        "4 lots sold together",
+        "Corner on 2 roads (E & S)",
+        "Concept design included"
+      ],
+      "areaNote": "Total of 4 lots · existing 4 buildings, total floor area 486.68㎡",
+      "floor": "Entire buildings (4)",
+      "totalFloor": "2~3 floors above ground",
+      "dir": "East-facing (main road)",
+      "parking": "1 space at present (4 buildings combined)",
+      "desc": "Four lots in Mukjeong-dong (묵정동), total land 379.4㎡ (about 114.8 pyeong), are sold together. This corner site faces a road of about 15m on the east and about 6m on the south, and is recommended for buyers planning a new building such as a printing factory.\nIt lies in a Type 3 General Residential Zone within a District Unit Plan area. There are currently 4 buildings of 2~3 floors on the site (total floor area 486.68㎡).\nAn AI concept design (플렉시티) studied a building of 1 basement and 5 above-ground floors, about 1,008㎡ total floor area, floor area ratio about 246% (within the 250% allowed), a ground-floor workshop of about 123㎡ (4m ceiling), and 9 planned parking spaces (7 required).\nThe bird's-eye view, floor plan and section in the photos are concept design examples; actual permits (whether a factory or manufacturing use is allowed, floor area ratio, parking, etc.) may differ. Road widths are map measurements and may differ from an on-site survey."
+    }
+  },
+  {
     "id": "jangchung-tworoom",
     "status": "공개",
     "cat": "원룸·투룸",

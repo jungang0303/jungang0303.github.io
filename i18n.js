@@ -174,7 +174,7 @@
     dir: { "동":"东", "서":"西", "남":"南", "북":"北", "남동":"东南", "남서":"西南", "북동":"东北", "북서":"西北" },
     basis: { "안방":"主卧", "거실":"客厅", "주된 출입구":"主入口" },
     now: "可立即入住", vacant: "（目前空置）", nego: "（可协商）",
-    apr: { "건축물대장 미기재 (2017년 1월 전체 대수선)": "建筑物台账未记载（2017年1月整体大修）" }, paren: { "인터넷 포함": "含网费",       "공용관리비, 수도, 인터넷 포함": "含公共管理费、水费、网费", "건물 공용부분 청소비, 화장실 청소비, 주차관리비, 수도요금 포함": "含大楼公共区域清洁费、卫生间清洁费、停车管理费、水费", "수도, 인터넷 포함": "含水费、网费",
+    apr: { "건축물대장 미기재 (2017년 1월 전체 대수선)": "建筑物台账未记载（2017年1月整体大修）", "1955년 11월 1일 · 1961년 6월 20일 · 1996년 9월 16일 · 2024년 5월 16일 (기존 4개 동)": "1955年11月1日 · 1961年6月20日 · 1996年9月16日 · 2024年5月16日（现有4栋）" }, paren: { "인터넷 포함": "含网费",       "공용관리비, 수도, 인터넷 포함": "含公共管理费、水费、网费", "건물 공용부분 청소비, 화장실 청소비, 주차관리비, 수도요금 포함": "含大楼公共区域清洁费、卫生间清洁费、停车管理费、水费", "수도, 인터넷 포함": "含水费、网费",
       "주차 1대 이용 시 15만원": "使用1个车位时为15万韩元", "공용관리비, 수도 포함": "含公共管理费、水费",
       "예상, 전기·수도 등 사용료 별도": "预估，电费、水费等使用费另计", "월 고정 관리비": "每月固定管理费"
     },
@@ -195,9 +195,9 @@
     },
     areaNote: { "임대 부분 (호실 중 일부)": "出租部分（房间的一部分）", "실측 (약 4평)": "实测（约4坪）", "실측 (약 5평)": "实测（约5坪）", "지하층 면적": "地下层面积", "지하층 전체": "整个地下层" },
     areaWord: { "공급":"供应面积", "계약면적":"合同面积", "대지":"土地" },
-    areaLabel: { "면적":"面积", "연면적":"总建筑面积", "허가일자":"建筑许可日期" },
+    areaLabel: { "면적":"面积", "연면적":"总建筑面积", "허가일자":"建筑许可日期", "대지면적":"土地面积" },
     use: {
-      "단독주택":"独立住宅", "공동주택":"共同住宅（多户住宅）", "제1종 근린생활시설":"第一类近邻生活设施（商业）",
+      "단독주택":"独立住宅", "근린생활시설 (기존 4개 동)":"近邻生活设施（现有4栋）", "공동주택":"共同住宅（多户住宅）", "제1종 근린생활시설":"第一类近邻生活设施（商业）",
       "제1종 근린생활시설 (소매점)":"第一类近邻生活设施（零售）", "제2종 근린생활시설":"第二类近邻生活设施（商业）",
       "제2종근린생활시설":"第二类近邻生活设施（商业）", "업무시설 (오피스텔)":"业务设施（商住公寓）", "업무시설":"业务设施",
       "체력단련장 (업무시설로 용도변경 진행 중)":"健身设施（正在办理变更为业务设施）"
@@ -230,7 +230,7 @@
     dir: { "동":"East", "서":"West", "남":"South", "북":"North", "남동":"Southeast", "남서":"Southwest", "북동":"Northeast", "북서":"Northwest" },
     basis: { "안방":"master bedroom", "거실":"living room", "주된 출입구":"main entrance" },
     now: "Available now", vacant: " (currently vacant)", nego: " (negotiable)",
-    apr: { "건축물대장 미기재 (2017년 1월 전체 대수선)": "Not recorded in the building register (fully renovated Jan 2017)" }, paren: { "인터넷 포함": "internet included",       "공용관리비, 수도, 인터넷 포함": "incl. common fees, water, internet", "건물 공용부분 청소비, 화장실 청소비, 주차관리비, 수도요금 포함": "incl. common area cleaning, restroom cleaning, parking management, water", "수도, 인터넷 포함": "incl. water, internet",
+    apr: { "건축물대장 미기재 (2017년 1월 전체 대수선)": "Not recorded in the building register (fully renovated Jan 2017)", "1955년 11월 1일 · 1961년 6월 20일 · 1996년 9월 16일 · 2024년 5월 16일 (기존 4개 동)": "Nov 1, 1955 · Jun 20, 1961 · Sep 16, 1996 · May 16, 2024 (existing 4 buildings)" }, paren: { "인터넷 포함": "internet included",       "공용관리비, 수도, 인터넷 포함": "incl. common fees, water, internet", "건물 공용부분 청소비, 화장실 청소비, 주차관리비, 수도요금 포함": "incl. common area cleaning, restroom cleaning, parking management, water", "수도, 인터넷 포함": "incl. water, internet",
       "주차 1대 이용 시 15만원": "₩150,000 with 1 parking space", "공용관리비, 수도 포함": "incl. common fees, water",
       "예상, 전기·수도 등 사용료 별도": "estimated; electricity, water etc. extra", "월 고정 관리비": "fixed monthly fee"
     },
@@ -251,9 +251,9 @@
     },
     areaNote: { "임대 부분 (호실 중 일부)": "Rented portion (part of the unit)", "실측 (약 4평)": "Measured (approx. 4 pyeong)", "실측 (약 5평)": "Measured (approx. 5 pyeong)", "지하층 면적": "Basement floor area", "지하층 전체": "Entire basement floor" },
     areaWord: { "공급":"Supply area", "계약면적":"Contract area", "대지":"Land" },
-    areaLabel: { "면적":"Area", "연면적":"Total floor area", "허가일자":"Building permit date" },
+    areaLabel: { "면적":"Area", "연면적":"Total floor area", "허가일자":"Building permit date", "대지면적":"Land area" },
     use: {
-      "단독주택":"Detached house", "공동주택":"Multi-unit housing", "제1종 근린생활시설":"Class 1 neighborhood facility (commercial)",
+      "단독주택":"Detached house", "근린생활시설 (기존 4개 동)":"Neighborhood facilities (existing 4 buildings)", "공동주택":"Multi-unit housing", "제1종 근린생활시설":"Class 1 neighborhood facility (commercial)",
       "제1종 근린생활시설 (소매점)":"Class 1 neighborhood facility (retail)", "제2종 근린생활시설":"Class 2 neighborhood facility (commercial)",
       "제2종근린생활시설":"Class 2 neighborhood facility (commercial)", "업무시설 (오피스텔)":"Business facility (officetel)", "업무시설":"Business facility",
       "체력단련장 (업무시설로 용도변경 진행 중)":"Fitness facility (change to business use in progress)"
