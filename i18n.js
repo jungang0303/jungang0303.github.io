@@ -175,7 +175,7 @@
     basis: { "안방":"主卧", "거실":"客厅", "주된 출입구":"主入口" },
     now: "可立即入住", vacant: "（目前空置）", nego: "（可协商）",
     apr: { "건축물대장 미기재 (2017년 1월 전체 대수선)": "建筑物台账未记载（2017年1月整体大修）", "1955년 11월 1일 · 1961년 6월 20일 · 1996년 9월 16일 · 2024년 5월 16일 (기존 4개 동)": "1955年11月1日 · 1961年6月20日 · 1996年9月16日 · 2024年5月16日（现有4栋）" }, paren: { "인터넷 포함": "含网费",       "공용관리비, 수도, 인터넷 포함": "含公共管理费、水费、网费", "건물 공용부분 청소비, 화장실 청소비, 주차관리비, 수도요금 포함": "含大楼公共区域清洁费、卫生间清洁费、停车管理费、水费", "수도, 인터넷 포함": "含水费、网费",
-      "주차 1대 이용 시 15만원": "使用1个车位时为15万韩元", "공용관리비, 수도 포함": "含公共管理费、水费",
+      "주차 1대 이용 시 15만원": "使用1个车位时为15万韩元", "공용관리비, 수도 포함": "含公共管理费、水费", "수도, 기타 관리비 포함": "含水费、其他管理费",
       "예상, 전기·수도 등 사용료 별도": "预估，电费、水费等使用费另计", "월 고정 관리비": "每月固定管理费"
     },
     lease: { "소유자 거주 중": "业主自住" },
@@ -184,7 +184,7 @@
       "50평당 1대 무료 (건물 전체 47대)": "每50坪免费1个车位（整栋共47个车位）", "1대 가능 (건물 전체 15대)": "可停1辆（整栋共15个车位）",
       "불가 (바로 옆 건물 월주차 알선 가능)": "不可停车（可介绍隔壁楼的月租车位）",
       "불가 (건물 전체 2대)": "不可停车（整栋共2个车位）",
-      "불가 (건물 전체 6대, 현재 만차)": "不可停车（整栋共6个车位，目前已满）", "불가 (건물 전체 7대, 현재 만차)": "不可停车（整栋共7个车位，目前已满）"
+      "불가 (건물 전체 6대, 현재 만차)": "不可停车（整栋共6个车位，目前已满）", "불가 (건물 전체 7대, 현재 만차)": "不可停车（整栋共7个车位，目前已满）", "가능 (건물 전체 5대, 이용 시 월 10만원 별도)": "可停车（整栋共5个车位，使用时每月另付10万韩元）"
     },
     opt: {
       "벽걸이 에어컨":"壁挂式空调", "천장형 에어컨":"吸顶式空调", "침대":"床", "책상":"书桌", "옷장":"衣柜", "신발장":"鞋柜",
@@ -231,7 +231,7 @@
     basis: { "안방":"master bedroom", "거실":"living room", "주된 출입구":"main entrance" },
     now: "Available now", vacant: " (currently vacant)", nego: " (negotiable)",
     apr: { "건축물대장 미기재 (2017년 1월 전체 대수선)": "Not recorded in the building register (fully renovated Jan 2017)", "1955년 11월 1일 · 1961년 6월 20일 · 1996년 9월 16일 · 2024년 5월 16일 (기존 4개 동)": "Nov 1, 1955 · Jun 20, 1961 · Sep 16, 1996 · May 16, 2024 (existing 4 buildings)" }, paren: { "인터넷 포함": "internet included",       "공용관리비, 수도, 인터넷 포함": "incl. common fees, water, internet", "건물 공용부분 청소비, 화장실 청소비, 주차관리비, 수도요금 포함": "incl. common area cleaning, restroom cleaning, parking management, water", "수도, 인터넷 포함": "incl. water, internet",
-      "주차 1대 이용 시 15만원": "₩150,000 with 1 parking space", "공용관리비, 수도 포함": "incl. common fees, water",
+      "주차 1대 이용 시 15만원": "₩150,000 with 1 parking space", "공용관리비, 수도 포함": "incl. common fees, water", "수도, 기타 관리비 포함": "incl. water, other fees",
       "예상, 전기·수도 등 사용료 별도": "estimated; electricity, water etc. extra", "월 고정 관리비": "fixed monthly fee"
     },
     lease: { "소유자 거주 중": "Owner-occupied" },
@@ -240,7 +240,7 @@
       "50평당 1대 무료 (건물 전체 47대)": "1 free space per 50 pyeong (47 spaces in the building)", "1대 가능 (건물 전체 15대)": "1 space available (15 spaces in the building)",
       "불가 (바로 옆 건물 월주차 알선 가능)": "Not available (monthly parking next door can be arranged)",
       "불가 (건물 전체 2대)": "Not available (2 spaces in the building)",
-      "불가 (건물 전체 6대, 현재 만차)": "Not available (6 spaces in the building, currently full)", "불가 (건물 전체 7대, 현재 만차)": "Not available (7 spaces in the building, currently full)"
+      "불가 (건물 전체 6대, 현재 만차)": "Not available (6 spaces in the building, currently full)", "불가 (건물 전체 7대, 현재 만차)": "Not available (7 spaces in the building, currently full)", "가능 (건물 전체 5대, 이용 시 월 10만원 별도)": "Available (5 spaces in the building, ₩100,000/month extra)"
     },
     opt: {
       "벽걸이 에어컨":"wall AC", "천장형 에어컨":"ceiling AC", "침대":"bed", "책상":"desk", "옷장":"wardrobe", "신발장":"shoe cabinet",

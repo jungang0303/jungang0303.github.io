@@ -15,6 +15,119 @@
    ========================================================= */
 window.LISTINGS = [
   {
+    "id": "jangchung-oneroom-11",
+    "status": "공개",
+    "cat": "원룸·투룸",
+    "title": "동대입구역 도보5분, 충무로역 도보10분 거리",
+    "loc": "중구 장충동2가",
+    "deal": "월세",
+    "deposit": 5000,
+    "rent": 50,
+    "fee": "5만원 (공용관리비, 수도 포함)",
+    "area": 25.92,
+    "floor": "1층",
+    "totalFloor": "4층",
+    "rooms": "방 1개 (오픈형)",
+    "baths": "욕실 1개",
+    "dir": "동향 (안방 기준)",
+    "approval": "1997년 4월 8일",
+    "use": "제2종근린생활시설",
+    "parking": "가능 (건물 전체 5대, 이용 시 월 10만원 별도)",
+    "violation": false,
+    "movein": "2027년 2월 4일부터",
+    "options": "벽걸이 에어컨, 신발장, 냉장고, 싱크대, 인덕션 / 개별난방",
+    "tags": [
+      "동대입구역 도보 5분",
+      "충무로역 도보 10분",
+      "넓은 원룸"
+    ],
+    "desc": "동국대 듀이카 옆에 위치한 큰 원룸\n\n인근 원룸 대비 아주 넓은 풀옵션 원룸 입니다.\n\n주방옆 보일러실에 창고 용도로 쓸만한 서비스 공간도 있습니다.\n\n주차시 주차요금 월10만원 별도 입니다. (주차 안할시 없음)",
+    "zh": {
+      "title": "东大入口站步行5分钟，忠武路站步行10分钟",
+      "tags": [
+        "东大入口站步行5分钟",
+        "忠武路站步行10分钟",
+        "宽敞一室"
+      ],
+      "desc": "位于东国大学Dewey Car（듀이카）旁的大一室\n\n与附近一室相比非常宽敞的全配置一室。\n\n厨房旁的锅炉房还有可用作储物的附加空间。\n\n停车需另付每月10万韩元停车费。（不停车则无此费用）"
+    },
+    "en": {
+      "title": "5 min to Dongguk Univ. Station, 10 min to Chungmuro Station",
+      "tags": [
+        "5 min to Dongguk Univ. Station",
+        "10 min to Chungmuro Station",
+        "Spacious studio"
+      ],
+      "desc": "A large studio next to Dewey Car (듀이카) at Dongguk University.\n\nA fully furnished studio that is very spacious compared with others nearby.\n\nThe boiler room beside the kitchen also has extra space you can use for storage.\n\nParking is ₩100,000 per month extra. (No charge if you do not park)"
+    },
+    "photos": [
+      "listings/jangchung-oneroom-11-1.jpg",
+      "listings/jangchung-oneroom-11-2.jpg",
+      "listings/jangchung-oneroom-11-3.jpg",
+      "listings/jangchung-oneroom-11-4.jpg",
+      "listings/jangchung-oneroom-11-5.jpg",
+      "listings/jangchung-oneroom-11-6.jpg",
+      "listings/jangchung-oneroom-11-7.jpg",
+      "listings/jangchung-oneroom-11-8.jpg"
+    ],
+    "updated": "2026-12-26"
+  },
+  {
+    "id": "jangchung-oneroom-12",
+    "status": "공개",
+    "cat": "원룸·투룸",
+    "title": "동대쪽문 도보2분 풀옵션 원룸",
+    "loc": "중구 장충동2가",
+    "jibun": "193-161",
+    "deal": "월세",
+    "deposit": 500,
+    "rent": 47,
+    "fee": "3만원 (공용관리비, 수도 포함)",
+    "area": 16.52,
+    "areaNote": "임대 부분 (호실 중 일부)",
+    "floor": "2층",
+    "totalFloor": "지상 5층, 지하 1층",
+    "rooms": "방 1개 (오픈형)",
+    "baths": "욕실 1개",
+    "dir": "북향 (안방 기준)",
+    "approval": "2000년 4월 4일",
+    "use": "공동주택",
+    "parking": "불가",
+    "violation": false,
+    "movein": "2027년 1월 23일부터",
+    "options": "벽걸이 에어컨, 신발장, 냉장고, 세탁기, 싱크대, 인덕션 / 개별난방",
+    "tags": [
+      "동대 쪽문 도보 2분",
+      "풀옵션"
+    ],
+    "desc": "동대쪽문 도보2분 거리 풀옵션 원룸\n\n동국대 체육관쪽문에서 가까워서 동대생분들에게 추천 드립니다.",
+    "zh": {
+      "title": "东大侧门步行2分钟全配置一室",
+      "tags": [
+        "东大侧门步行2分钟",
+        "全配置"
+      ],
+      "desc": "距东大侧门步行2分钟的全配置一室\n\n离东国大学体育馆侧门很近，推荐给东大学生。"
+    },
+    "en": {
+      "title": "Fully furnished studio, 2 min walk to Dongguk side gate",
+      "tags": [
+        "2 min to Dongguk side gate",
+        "Fully furnished"
+      ],
+      "desc": "Fully furnished studio, a 2-minute walk from the Dongguk side gate.\n\nClose to the Dongguk gym side gate, so we recommend it for Dongguk students."
+    },
+    "photos": [
+      "listings/jangchung-oneroom-12-1.jpg",
+      "listings/jangchung-oneroom-12-2.jpg",
+      "listings/jangchung-oneroom-12-3.jpg",
+      "listings/jangchung-oneroom-12-4.jpg",
+      "listings/jangchung-oneroom-12-5.jpg",
+      "listings/jangchung-oneroom-12-6.jpg"
+    ],
+    "updated": "2026-12-26"
+  },
+  {
     "id": "mukjeong-land-4lots",
     "status": "공개",
     "cat": "인쇄 공장·창고",
@@ -198,7 +311,7 @@ window.LISTINGS = [
     "deal": "월세",
     "deposit": 2000,
     "rent": 130,
-    "fee": "5만원",
+    "fee": "5만원 (수도, 기타 관리비 포함)",
     "area": 56.73,
     "areaLabel": "면적",
     "areaNote": "건축물대장 2층 면적",
@@ -206,18 +319,18 @@ window.LISTINGS = [
     "totalFloor": "3층",
     "rooms": "방 2개",
     "baths": "욕실 1개",
-    "dir": "남향 (안방 기준)",
+    "dir": "남향 (거실 기준)",
     "approval": "1964년 8월 18일",
     "use": "단독주택",
     "parking": "불가",
     "violation": true,
-    "movein": "2027년 2월 6일부터",
-    "options": "벽걸이 에어컨, 냉장고, 세탁기, 싱크대, 신발장 / 개별난방",
+    "movein": "2027년 2월 7일부터",
+    "options": "벽걸이 에어컨, 냉장고, 세탁기, 싱크대, 인덕션, 신발장 / 개별난방",
     "tags": [
       "방 2개 + 거실 겸 주방",
       "2층 전체"
     ],
-    "desc": "동국대학교 인근 2층 투룸입니다.\n방 2개와 거실 겸 주방, 욕실 1개로 구성된 넓은 구조입니다.\n건축물대장 기준 2층 면적 56.73㎡ 입니다.\n2027년 2월 6일부터 입주 가능합니다.\n관리비 5만원",
+    "desc": "동국대학교 인근 2층 투룸입니다.\n방 2개와 거실 겸 주방, 욕실 1개로 구성된 넓은 구조입니다.\n건축물대장 기준 2층 면적 56.73㎡ 입니다.\n2027년 2월 7일부터 입주 가능합니다.\n관리비 5만원",
     "photos": [
       "listings/mukjeong-tworoom-1.jpg",
       "listings/mukjeong-tworoom-2.jpg",
@@ -228,14 +341,14 @@ window.LISTINGS = [
       "listings/mukjeong-tworoom-7.jpg",
       "listings/mukjeong-tworoom-8.jpg"
     ],
-    "updated": "2026-12-18",
+    "updated": "2026-12-26",
     "zh": {
       "title": "东国大附近 带客厅 宽敞两室",
       "tags": [
         "两室+客厅兼厨房",
         "整层2楼"
       ],
-      "desc": "东国大学附近的2楼两室。\n由2个房间、客厅兼厨房、1个卫生间组成，空间宽敞。\n按建筑物台账，2楼面积为56.73㎡。\n2027年2月6日起可入住。\n管理费5万韩元。",
+      "desc": "东国大学附近的2楼两室。\n由2个房间、客厅兼厨房、1个卫生间组成，空间宽敞。\n按建筑物台账，2楼面积为56.73㎡。\n2027年2月7日起可入住。\n管理费5万韩元。",
       "areaNote": "建筑物台账2楼面积"
     },
     "en": {
@@ -244,7 +357,7 @@ window.LISTINGS = [
         "2 rooms + living/kitchen",
         "Whole 2nd floor"
       ],
-      "desc": "A 2nd-floor two-room unit near Dongguk University.\nSpacious layout with 2 rooms, a living room with kitchen, and 1 bathroom.\nThe 2nd-floor area is 56.73㎡ per the building register.\nAvailable from February 6, 2027.\nMaintenance fee ₩50,000.",
+      "desc": "A 2nd-floor two-room unit near Dongguk University.\nSpacious layout with 2 rooms, a living room with kitchen, and 1 bathroom.\nThe 2nd-floor area is 56.73㎡ per the building register.\nAvailable from February 7, 2027.\nMaintenance fee ₩50,000.",
       "areaNote": "2nd-floor area per building register"
     }
   },
