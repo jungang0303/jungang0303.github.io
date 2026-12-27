@@ -415,57 +415,6 @@ window.LISTINGS = [
     }
   },
   {
-    "id": "gwanghui-oneroom",
-    "status": "공개",
-    "cat": "원룸·투룸",
-    "title": "광희동 풀옵션 원룸",
-    "loc": "중구 광희동2가",
-    "deal": "월세",
-    "deposit": 500,
-    "rent": 60,
-    "fee": "7만원 (공용관리비, 수도, 인터넷 포함)",
-    "area": 16,
-    "floor": "1층",
-    "totalFloor": "4층",
-    "rooms": "방 1개 (오픈형)",
-    "baths": "욕실 1개",
-    "dir": "서향 (안방 기준)",
-    "approval": "2018년 1월 12일",
-    "use": "제2종근린생활시설",
-    "parking": "불가 (건물 전체 6대, 현재 만차)",
-    "violation": false,
-    "movein": "2027년 2월 5일부터",
-    "options": "벽걸이 에어컨, 옷장, 신발장, 냉장고, 세탁기, 인덕션, 전자레인지, 비디오폰, 인터폰, CCTV, 현관보안, 화재경보기 / 개별난방",
-    "tags": [
-      "동대문역사문화공원역 도보 5분",
-      "풀옵션"
-    ],
-    "desc": "동대문역사문화공원역 도보5분, 동대입구역 도보12분 거리\n폴리싱 타일 바닥에 블랙 & 화이트톤의 아담한 풀옵션 원룸\n지하철 2,3,4,5,6 호선 모두 도보로 이동 가능한 위치\n동대문 직장인 또는 동국대 학생들에게 좋은 위치 입니다.\n*외국인은 임대 불가능한 집 입니다. 내국인만 입주 가능 합니다.\n*주차장은 있으나 현재 만차로 주차는 불가능 합니다.",
-    "photos": [
-      "listings/gwanghui-oneroom-1.jpg",
-      "listings/gwanghui-oneroom-2.jpg",
-      "listings/gwanghui-oneroom-3.jpg",
-      "listings/gwanghui-oneroom-4.jpg"
-    ],
-    "updated": "2026-12-12",
-    "zh": {
-      "title": "光熙洞全配置一室",
-      "tags": [
-        "东大门历史文化公园站步行5分钟",
-        "全配置"
-      ],
-      "desc": "东大门历史文化公园站步行5分钟，东大入口站步行12分钟\n抛光瓷砖地面，黑白色调的小巧全配置一室\n地铁2、3、4、5、6号线均可步行到达\n适合在东大门上班的上班族或东国大学学生。\n*本房不可租给外国人，仅限韩国人入住。\n*有停车场，但目前车位已满，无法停车。"
-    },
-    "en": {
-      "title": "Fully furnished studio in Gwanghui-dong",
-      "tags": [
-        "5 min to Dongdaemun History & Culture Park Stn",
-        "Fully furnished"
-      ],
-      "desc": "5 min walk to Dongdaemun History & Culture Park Station, 12 min to Dongguk Univ. Station.\nCompact, fully furnished studio with polished tile floors in a black & white tone.\nLines 2, 3, 4, 5 and 6 are all within walking distance.\nA good location for people working in Dongdaemun or Dongguk University students.\n*Not available to foreigners. Korean nationals only.\n*There is a parking lot, but it is currently full, so parking is not available."
-    }
-  },
-  {
     "id": "mukjeong-oneroom-5",
     "status": "공개",
     "cat": "원룸·투룸",
