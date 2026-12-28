@@ -15,64 +15,6 @@
    ========================================================= */
 window.LISTINGS = [
   {
-    "id": "jangchung-oneroom-11",
-    "status": "공개",
-    "cat": "원룸·투룸",
-    "title": "동대입구역 도보5분, 충무로역 도보10분 거리",
-    "loc": "중구 장충동2가",
-    "deal": "월세",
-    "deposit": 5000,
-    "rent": 50,
-    "fee": "5만원 (공용관리비, 수도 포함)",
-    "area": 25.92,
-    "floor": "1층",
-    "totalFloor": "4층",
-    "rooms": "방 1개 (오픈형)",
-    "baths": "욕실 1개",
-    "dir": "동향 (안방 기준)",
-    "approval": "1997년 4월 8일",
-    "use": "제2종근린생활시설",
-    "parking": "가능 (건물 전체 5대, 이용 시 월 10만원 별도)",
-    "violation": false,
-    "movein": "2027년 2월 4일부터",
-    "options": "벽걸이 에어컨, 신발장, 냉장고, 싱크대, 인덕션 / 개별난방",
-    "tags": [
-      "동대입구역 도보 5분",
-      "충무로역 도보 10분",
-      "넓은 원룸"
-    ],
-    "desc": "동국대 듀이카 옆에 위치한 큰 원룸\n\n인근 원룸 대비 아주 넓은 풀옵션 원룸 입니다.\n\n주방옆 보일러실에 창고 용도로 쓸만한 서비스 공간도 있습니다.\n\n주차시 주차요금 월10만원 별도 입니다. (주차 안할시 없음)",
-    "zh": {
-      "title": "东大入口站步行5分钟，忠武路站步行10分钟",
-      "tags": [
-        "东大入口站步行5分钟",
-        "忠武路站步行10分钟",
-        "宽敞一室"
-      ],
-      "desc": "位于东国大学Dewey Car（듀이카）旁的大一室\n\n与附近一室相比非常宽敞的全配置一室。\n\n厨房旁的锅炉房还有可用作储物的附加空间。\n\n停车需另付每月10万韩元停车费。（不停车则无此费用）"
-    },
-    "en": {
-      "title": "5 min to Dongguk Univ. Station, 10 min to Chungmuro Station",
-      "tags": [
-        "5 min to Dongguk Univ. Station",
-        "10 min to Chungmuro Station",
-        "Spacious studio"
-      ],
-      "desc": "A large studio next to Dewey Car (듀이카) at Dongguk University.\n\nA fully furnished studio that is very spacious compared with others nearby.\n\nThe boiler room beside the kitchen also has extra space you can use for storage.\n\nParking is ₩100,000 per month extra. (No charge if you do not park)"
-    },
-    "photos": [
-      "listings/jangchung-oneroom-11-1.jpg",
-      "listings/jangchung-oneroom-11-2.jpg",
-      "listings/jangchung-oneroom-11-3.jpg",
-      "listings/jangchung-oneroom-11-4.jpg",
-      "listings/jangchung-oneroom-11-5.jpg",
-      "listings/jangchung-oneroom-11-6.jpg",
-      "listings/jangchung-oneroom-11-7.jpg",
-      "listings/jangchung-oneroom-11-8.jpg"
-    ],
-    "updated": "2026-12-26"
-  },
-  {
     "id": "jangchung-oneroom-12",
     "status": "공개",
     "cat": "원룸·투룸",
