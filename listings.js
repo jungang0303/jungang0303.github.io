@@ -15,61 +15,6 @@
    ========================================================= */
 window.LISTINGS = [
   {
-    "id": "jangchung-oneroom-12",
-    "status": "공개",
-    "cat": "원룸·투룸",
-    "title": "동대쪽문 도보2분 풀옵션 원룸",
-    "loc": "중구 장충동2가",
-    "jibun": "193-161",
-    "deal": "월세",
-    "deposit": 500,
-    "rent": 47,
-    "fee": "3만원 (공용관리비, 수도 포함)",
-    "area": 16.52,
-    "areaNote": "임대 부분 (호실 중 일부)",
-    "floor": "2층",
-    "totalFloor": "지상 5층, 지하 1층",
-    "rooms": "방 1개 (오픈형)",
-    "baths": "욕실 1개",
-    "dir": "북향 (안방 기준)",
-    "approval": "2000년 4월 4일",
-    "use": "공동주택",
-    "parking": "불가",
-    "violation": false,
-    "movein": "2027년 1월 23일부터",
-    "options": "벽걸이 에어컨, 신발장, 냉장고, 세탁기, 싱크대, 인덕션 / 개별난방",
-    "tags": [
-      "동대 쪽문 도보 2분",
-      "풀옵션"
-    ],
-    "desc": "동대쪽문 도보2분 거리 풀옵션 원룸\n\n동국대 체육관쪽문에서 가까워서 동대생분들에게 추천 드립니다.",
-    "zh": {
-      "title": "东大侧门步行2分钟全配置一室",
-      "tags": [
-        "东大侧门步行2分钟",
-        "全配置"
-      ],
-      "desc": "距东大侧门步行2分钟的全配置一室\n\n离东国大学体育馆侧门很近，推荐给东大学生。"
-    },
-    "en": {
-      "title": "Fully furnished studio, 2 min walk to Dongguk side gate",
-      "tags": [
-        "2 min to Dongguk side gate",
-        "Fully furnished"
-      ],
-      "desc": "Fully furnished studio, a 2-minute walk from the Dongguk side gate.\n\nClose to the Dongguk gym side gate, so we recommend it for Dongguk students."
-    },
-    "photos": [
-      "listings/jangchung-oneroom-12-1.jpg",
-      "listings/jangchung-oneroom-12-2.jpg",
-      "listings/jangchung-oneroom-12-3.jpg",
-      "listings/jangchung-oneroom-12-4.jpg",
-      "listings/jangchung-oneroom-12-5.jpg",
-      "listings/jangchung-oneroom-12-6.jpg"
-    ],
-    "updated": "2026-12-26"
-  },
-  {
     "id": "mukjeong-land-4lots",
     "status": "공개",
     "cat": "인쇄 공장·창고",
