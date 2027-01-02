@@ -187,7 +187,7 @@
       "불가 (건물 전체 6대, 현재 만차)": "不可停车（整栋共6个车位，目前已满）", "불가 (건물 전체 7대, 현재 만차)": "不可停车（整栋共7个车位，目前已满）", "가능 (건물 전체 5대, 이용 시 월 10만원 별도)": "可停车（整栋共5个车位，使用时每月另付10万韩元）"
     },
     opt: {
-      "벽걸이 에어컨":"壁挂式空调", "천장형 에어컨":"吸顶式空调", "침대":"床", "책상":"书桌", "옷장":"衣柜", "신발장":"鞋柜",
+      "벽걸이 에어컨":"壁挂式空调", "천장형 에어컨":"吸顶式空调", "침대":"床", "책상":"书桌", "옷장":"衣柜", "붙박이장":"嵌入式衣柜", "신발장":"鞋柜",
       "냉장고":"冰箱", "세탁기":"洗衣机", "싱크대":"水槽", "방범창":"防盗窗", "인덕션":"电磁炉", "전자레인지":"微波炉", "가스레인지":"燃气灶",
       "엘리베이터":"电梯", "엘리베이터 2대":"电梯2部", "테라스":"露台", "베란다":"阳台", "개별난방":"独立供暖",
       "실내 전용 화장실":"室内专用卫生间", "환기 설비":"通风设备", "탕비실":"茶水间", "내부 남녀 화장실 2개":"内部男女卫生间2个",
@@ -243,7 +243,7 @@
       "불가 (건물 전체 6대, 현재 만차)": "Not available (6 spaces in the building, currently full)", "불가 (건물 전체 7대, 현재 만차)": "Not available (7 spaces in the building, currently full)", "가능 (건물 전체 5대, 이용 시 월 10만원 별도)": "Available (5 spaces in the building, ₩100,000/month extra)"
     },
     opt: {
-      "벽걸이 에어컨":"wall AC", "천장형 에어컨":"ceiling AC", "침대":"bed", "책상":"desk", "옷장":"wardrobe", "신발장":"shoe cabinet",
+      "벽걸이 에어컨":"wall AC", "천장형 에어컨":"ceiling AC", "침대":"bed", "책상":"desk", "옷장":"wardrobe", "붙박이장":"built-in closet", "신발장":"shoe cabinet",
       "냉장고":"refrigerator", "세탁기":"washing machine", "싱크대":"sink", "방범창":"window security bars", "인덕션":"induction cooktop", "전자레인지":"microwave", "가스레인지":"gas stove",
       "엘리베이터":"elevator", "엘리베이터 2대":"2 elevators", "테라스":"terrace", "베란다":"balcony", "개별난방":"individual heating",
       "실내 전용 화장실":"private indoor restroom", "환기 설비":"ventilation", "탕비실":"pantry", "내부 남녀 화장실 2개":"2 restrooms inside (men's and women's)",

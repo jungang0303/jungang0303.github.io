@@ -15,6 +15,117 @@
    ========================================================= */
 window.LISTINGS = [
   {
+    "id": "gwanghui-oneroom-2",
+    "status": "공개",
+    "cat": "원룸·투룸",
+    "title": "광희동 주방분리형 풀옵션 원룸",
+    "loc": "중구 광희동2가",
+    "jibun": "217-8",
+    "deal": "월세",
+    "deposit": 500,
+    "rent": 70,
+    "fee": "7만원 (공용관리비, 수도, 인터넷 포함)",
+    "area": 19.82,
+    "floor": "3층",
+    "totalFloor": "4층",
+    "rooms": "방 1개 (분리형)",
+    "baths": "욕실 1개",
+    "dir": "남향 (안방 기준)",
+    "approval": "2018년 1월 12일",
+    "use": "단독주택",
+    "parking": "불가",
+    "violation": false,
+    "movein": "2027년 2월 28일부터",
+    "options": "벽걸이 에어컨, 신발장, 냉장고, 세탁기, 인덕션, 전자레인지, 인터폰, CCTV, 현관보안 / 개별난방",
+    "tags": [
+      "동대문역사문화공원역 도보 5분",
+      "풀옵션",
+      "주방 분리형"
+    ],
+    "desc": "동대입구역 12분, 동대문역사문화공원역 5분 거리\n\n미닫이문으로 주방 분리된 풀옵션 원룸\n\n동대생 또는 인근 동대문 직장인분들께 추천 드립니다.\n\n*외국인은 임대 불가능한 집 입니다. 내국인만 입주 가능 합니다.",
+    "photos": [
+      "listings/gwanghui-oneroom-2-1.jpg",
+      "listings/gwanghui-oneroom-2-2.jpg",
+      "listings/gwanghui-oneroom-2-3.jpg",
+      "listings/gwanghui-oneroom-2-4.jpg",
+      "listings/gwanghui-oneroom-2-5.jpg"
+    ],
+    "updated": "2027-01-02",
+    "zh": {
+      "title": "光熙洞厨房分离式全配置一室",
+      "tags": [
+        "东大门历史文化公园站步行5分钟",
+        "全配置",
+        "厨房分离式"
+      ],
+      "desc": "东大入口站12分钟，东大门历史文化公园站5分钟\n\n用推拉门将厨房隔开的全配置一室\n\n推荐给东国大学学生或在东大门附近上班的人士。\n\n*本房不可租给外国人，仅限韩国人入住。"
+    },
+    "en": {
+      "title": "Fully furnished studio with separate kitchen in Gwanghui-dong",
+      "tags": [
+        "5 min to Dongdaemun History & Culture Park Stn",
+        "Fully furnished",
+        "Separate kitchen"
+      ],
+      "desc": "12 min to Dongguk Univ. Station, 5 min to Dongdaemun History & Culture Park Station.\n\nFully furnished studio with the kitchen separated by a sliding door.\n\nRecommended for Dongguk University students or people working near Dongdaemun.\n\n*Not available to foreigners. Korean nationals only."
+    }
+  },
+  {
+    "id": "jangchung1-oneroom-5",
+    "status": "공개",
+    "cat": "원룸·투룸",
+    "title": "장충동 풀옵션 원룸",
+    "loc": "중구 장충동1가",
+    "jibun": "38-60",
+    "deal": "월세",
+    "deposit": 500,
+    "rent": 65,
+    "fee": "7만원 (공용관리비, 수도, 인터넷 포함)",
+    "area": 19.83,
+    "floor": "2층",
+    "totalFloor": "3층",
+    "rooms": "방 1개 (오픈형)",
+    "baths": "욕실 1개",
+    "dir": "북향 (안방 기준)",
+    "approval": "2015년 5월 13일",
+    "use": "단독주택",
+    "parking": "불가",
+    "violation": false,
+    "movein": "2027년 2월 10일부터",
+    "options": "벽걸이 에어컨, 옷장, 붙박이장, 냉장고, 세탁기, 싱크대, 인덕션, 인터폰, 현관보안, 화재경보기 / 개별난방",
+    "tags": [
+      "동대문역사문화공원역 도보 5분",
+      "풀옵션"
+    ],
+    "desc": "동대문역사문화공원역 도보 5분, 동국대 도보 12분으로 동대생분들도 많이 거주하는 원룸입니다.\n\n동대문도 도보로 이동 가능한 위치로 동대문 인근 직장인분들께도 추천 드립니다.\n\n*집주인의 요청으로 외국인은 입주 불가능 합니다.",
+    "photos": [
+      "listings/jangchung1-oneroom-5-1.jpg",
+      "listings/jangchung1-oneroom-5-2.jpg",
+      "listings/jangchung1-oneroom-5-3.jpg",
+      "listings/jangchung1-oneroom-5-4.jpg",
+      "listings/jangchung1-oneroom-5-5.jpg",
+      "listings/jangchung1-oneroom-5-6.jpg",
+      "listings/jangchung1-oneroom-5-7.jpg"
+    ],
+    "updated": "2027-01-02",
+    "zh": {
+      "title": "奖忠洞全配置一室",
+      "tags": [
+        "东大门历史文化公园站步行5分钟",
+        "全配置"
+      ],
+      "desc": "东大门历史文化公园站步行5分钟，东国大学步行12分钟，也有很多东国大学学生居住的一室。\n\n步行即可到达东大门，也推荐给在东大门附近上班的人士。\n\n*应房东要求，外国人不可入住。"
+    },
+    "en": {
+      "title": "Fully furnished studio in Jangchung-dong",
+      "tags": [
+        "5 min to Dongdaemun History & Culture Park Stn",
+        "Fully furnished"
+      ],
+      "desc": "5 min walk to Dongdaemun History & Culture Park Station and 12 min walk to Dongguk University; many Dongguk students live here.\n\nDongdaemun is also within walking distance, so we recommend it for people working nearby.\n\n*At the landlord's request, foreign nationals cannot move in."
+    }
+  },
+  {
     "id": "mukjeong-land-4lots",
     "status": "공개",
     "cat": "인쇄 공장·창고",
